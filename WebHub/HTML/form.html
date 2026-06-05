@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!--* http:1.get 2.post 3.put (To update whole data) 4.patch (To update a piece) 5.delete -->
+         <!--! action = "" to mention the seerver| method = "" to mention the http request or response. -->
+    <form >
+      <fieldset>
+        <legend><strong>Form</strong></legend>
+        <label for="new">First Name:</label> <br>
+        <input type="text" id="new" placeholder="Enter firstname: ">
+        <br> 
+        <label for="lnew">Last Name:</label> <br>
+        <input type="text" id="lnew" placeholder="Enter lastname: "> 
+        <br>
+        <label for="num">Num:</label> <br>
+        <input type="number" id="num" placeholder="Enter num: ">
+        <br>
+        <label for="age">Age:</label> <br>
+        <input type="number" id="age" placeholder="Enter your age: ">
+        <br>
+        <label for="">Password:</label><br>
+        <input type="password" placeholder="Enter password:">
+        <br>
+        <!-- ! If name  attribute's values are same for each input then user can only select one from each radio button -->
+         <label for=""><u><b>Gender</b></u></label><br>
+        <input type="radio" name="gender">Male
+        <input type="radio" name="gender">Female
+        <input type="radio" name="gender">Others<br>
+        <label for=""><u><b>Hobbies</b></u></label> <br>
+        <input type="checkbox">Travelling <br>
+        <input type="checkbox">Sleeping <br>
+        <input type="checkbox">Cooking <br>
+        <input type="checkbox">Drawing <br>
+        <input type="checkbox">Fitness <br>
+        <label for=""><u><b>Choose the  type of pati you are</b></u></label> <br>
+        <select name="" id="">
+          <option value=""></option>
+          <option value="">Roadpati</option>
+          <option value="">Karodpati</option>
+          <option value="">Chaipatti</option>
+        </select>
+        <br>
+        <label for="">Upload File:</label>
+        <input type="file">
+        <br>
+        <label for="">Choose Color:</label>
+        <input type="color">
+        <br>
+        <label for="">Choose Date:</label>
+        <input type="date">
+        <br>
+        <label for="">Choose Time:</label>
+        <input type="time">
+        <br>
+        <label for="">Choose Date&Time:</label>
+        <input type="datetime-local">
+        <br>
+        <label for="">Choose Month:</label>
+        <input type="month">
+        <br>
+        <input type="range">
+        <br>
+        <input type="search" placeholder="Search here">
+        <br>
+        <input type="url" placeholder="url" value="http://">
+        <br>
+        <input type="reset">
+        <input type="button" value="button">
+        <input type="submit" value="Submit form">
+        <button>Submit</button> </fieldset> 
+        <!--& Default value of buttonn tag is submit-->
+      </fieldset>
+      
+    </form>
+  </body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atelier</title>
+    <link rel="stylesheet" href="./checkout.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="nav">
+        <div class="nav-logo">Atelier</div>
+        <div class="nav-list">
+            <ul type="none">
+                <li><a href="#">New Arrivals</a></li>
+                <li><a href="#">Collections</a></li>
+                <li><a href="#">Men</a></li>
+                <li><a href="#">Women</a></li>
+                <li><a href="#">Sale</a></li>
+            </ul>
+        </div>
+        <div class="nav-content">
+            <div class="nav-user">
+                <button><i class="fa-regular fa-user"></i></button>
+                <button><i class="fa-solid fa-cart-arrow-down"></i></button>
+            </div>
+        </div>
+        <div class="nav-menu">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </div>
+
+    <!-- Payment -->
+
+    <div class="payment-box">
+        <div class="payment-section">
+            <div class="checkout-line"></div>
+            <div class="checkout-ship">
+                <div class="cs-box">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+                <p>SHIPPING</p>
+            </div>
+            <div class="checkout-payment">
+                <div class="cp-box">
+                    <i class="fa-solid fa-money-bills"></i>
+                </div>
+                <p>PAYMENT</p>
+            </div>
+            <div class="checkout-review">
+                <div class="cr-box">
+                    <i class="fa-regular fa-message"></i>
+                </div>
+                <p>REVIEW</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Content -->
+
+    <div class="checkout">
+        <div class="checkout-content">
+            <div class="cc-left">
+                <p> <i class="fa-solid fa-lock"></i> Your transaction is encrypted with 256-bit SSL security. Shop with confidence.</p>
+                <div class="cc-shipping">
+                    <div class="s-address">
+                        <div class="a-icon"><i class="fa-regular fa-truck"></i></div>
+                        <div class="address">
+                            <h4>Shipping Address</h4>
+                            <p>221B Baker St, London, NW1 6XE, UK</p>
+                        </div>
+                    </div>
+                    <div class="s-button">
+                        <button>Change</button>
+                    </div>
+                </div>
+                <div class="cl-payment">
+                    <h2>Select Payment Method</h2>
+                    <div class="payment-cards">
+                        <div class="credit-card">
+                            <div class="credit-heading">
+                                <div class="ch-left">
+                                    <i class="fa-regular fa-credit-card"></i>
+                                    <div class="c-data">
+                                        <h4>Credit or Debit Card</h4>
+                                        <p>All major cards accepted</p>
+                                    </div>
+                                </div>
+                                <div class="ch-right">
+                                    <button>VISA</button>
+                                    <button>MC</button>
+                                </div>
+                            </div>
+                            <form>
+                                <label for="number">CARD NUMBER</label>
+                                <input type="text" placeholder="xxxx xxxx xxxx xxxx">
+                                <div class="line-inputs">
+                                    <div class="li-l">
+                                        <label for="expir">EXPIRY DATE</label>
+                                        <input type="text" placeholder="MM/YY">
+                                    </div>
+                                    <div class="li-r">
+                                        <label for="cvv">CVV</label>
+                                        <input type="text" placeholder="123">
+                                    </div>
+                                </div>
+                                <p><input type="checkbox"> Save card details for faster checkout</p>
+                            </form>
+                        </div>
+                        <div class="upi">
+                            <div class="upi-l"><i class="fa-solid fa-qrcode"></i> UPI / QR Code</div>
+                            <div class="upi-r"><i class="fa-solid fa-angle-down"></i></div>
+                        </div>
+                        <div class="wallet">
+                            <div class="wallet-l"><i class="fa-solid fa-wallet"></i>Digital Wallets (Apple Pay, PayPal)</div>
+                            <div class="wallet-r"><i class="fa-solid fa-angle-down"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cc-right">
+                <div class="ccr-heading">
+                    <h3>ORDER SUMMARY</h3>
+                    </div>
+                    <div class="checkout-items">
+                        <div class="c-item">
+                            <img src="./media/c-img1.jpg">
+                            <div class="item-cont">
+                                <h4>Heritage Wool Overcoat</h4>
+                                <p>Midnight Blue / Large</p>
+                                <span>$450.00</span>
+                            </div>
+                        </div>
+                        <div class="c-item">
+                            <img src="./media/c-img2.jpg">
+                            <div class="item-cont">
+                                <h4>Heritage Wool Overcoat</h4>
+                                <p>Midnight Blue / Large</p>
+                                <span>$450.00</span>
+                            </div>
+                        </div>
+                        <hr>
+                        <div class="price-box">
+                            <div class="p-box">
+                                <p>Subtotal</p>
+                                <span>$570.00</span>
+                            </div>
+                            <div class="p-box">
+                                <p>Shipping</p>
+                                <span> <font color="#333697">Free</font></span>
+                            </div>
+                            <div class="p-box">
+                                <p>Estimated Tax</p>
+                                <span>$45.60</span>
+                            </div>
+                        </div>
+                        <hr>
+
+                        <div class="amount">
+                            <div class="t-amount">
+                                <p>TOTAL AMOUNT</p>
+                                <h2>$ 615.60</h2>
+                            </div>
+                            <div class="inc">
+                                Inc. VAT
+                            </div>
+                        </div>
+                        <button class="co-btn">Confirm Payment</button>
+                        <div class="badges">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <i class="fa-solid fa-shield-heart"></i>
+                            <i class="fa-solid fa-medal"></i>
+                        </div>
+                    </div>
+                    <div class="f-para">
+                        <p>By clicking "Confirm Payment", you agree to Atelier's <a href="#">Terms of Service</a> and <a href="#">Privacy Policy.</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Footer -->
+
+    <div class="footer">
+        <div class="f-content">
+            <div class="f-content1">
+                <h4>Atelier</h4>
+                <p>Defining the future of curated digital commerce with timeless aesthetics.</p>
+            </div>
+            <div class="f-content2">
+                <h4>CUSTOMER CARE</h4>
+                <a href="#">Shipping Info</a>
+                <a href="#">Returns</a>
+                <a href="#">Contact Us</a>
+            </div>
+            <div class="f-content3">
+                <h4>LEGAL</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+            <div class="f-content4">
+                <h4>NEWS LETTER</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <div class="f-input">
+                    <input type="text" placeholder="Email">
+                    <button><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="copyright">
+            <p><i class="fa-regular fa-copyright"></i> 2026 The Digital Atelier. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
